@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f2">
+  <meta name="description" content="Get in touch with Jordan Lee about your next creative or development project.">
+  <title>Contact — Jordan Lee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><nav class="nav container" aria-label="Main navigation"><a class="wordmark" href="index.html" aria-label="Jordan Lee home">j<span>.</span>lee</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation menu"><span></span><span></span></button><div class="nav-links" id="primary-menu"><a href="index.html">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></div><a class="nav-cta" href="contact.html">Let’s talk <span aria-hidden="true">↗</span></a></nav></header>
+  <main class="container inner-page">
+    <section class="page-hero contact-hero"><p class="eyebrow">GOOD THINGS START WITH A HELLO</p><h1>Have a good one<br><span class="serif-accent">in mind?</span></h1><p class="page-lede">Tell me a little about it. I’m always up for a thoughtful conversation and a new challenge.</p></section>
+    <section class="contact-layout">
+      <aside class="contact-aside"><p class="eyebrow">A FEW OTHER WAYS</p><h2>Prefer a<br>direct line?</h2><p>Drop a note whenever it suits you. I usually get back within two working days.</p><a class="email-link" href="mailto:hello@jordanlee.design">hello@jordanlee.design <span aria-hidden="true">↗</span></a><div class="contact-note"><span class="note-star">✳</span><p>Currently booking select projects for the coming season.</p></div></aside>
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-row"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="How should I address you?" required></div>
+        <div class="form-row"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+        <div class="form-row"><label for="subject">What’s this about?</label><select id="subject" name="subject" required><option value="" selected disabled>Choose a project type</option><option>Web design &amp; development</option><option>Product design</option><option>Brand &amp; e-commerce</option><option>Something else</option></select></div>
+        <div class="form-row"><label for="message">A little about your project</label><textarea id="message" name="message" rows="4" placeholder="The big idea, the small details, or just a starting point..." required></textarea></div>
+        <button class="button button-dark submit-button" type="submit">Send your message <span aria-hidden="true">↗</span></button>
+        <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        <p class="form-disclaimer">This demo form validates your details in your browser. It doesn’t send or store your message.</p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="wordmark" href="index.html">j<span>.</span>lee</a><p>Made with intention in Portland, OR.</p><span>© <span data-year></span> Jordan Lee</span></div></footer>
+</body>
+</html>
